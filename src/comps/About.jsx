@@ -7,6 +7,8 @@ gsap.registerPlugin(useGSAP, ScrollTrigger);
 const img1 = "/img/about_01.png";
 const img2 = "/img/about_02.png";
 const img3 = "/img/about_03.png";
+const img4 = "/img/about_04.png";
+const img5 = "/img/about_05.png";
 
 export function About() {
     const cont = useRef(null);
@@ -87,7 +89,7 @@ export function About() {
                 <div
                     id="scrollSection"
                     ref={scrollSection}
-                    className="flex flex-col md:flex-row gap-22 md:gap-0 items-center relative py-12 h-full md:h-[60vh] w-full md:w-[400vw] text-white text-xs md:text-md"
+                    className="flex flex-col md:flex-row gap-22 md:gap-0 items-center relative py-12 h-full md:h-[60vh] w-full md:w-[200vw] text-white text-xs md:text-md"
                 >
                     <div className="md:absolute md:top-4 md:left-[30vw] flex flex-col items-center text-center gap-2">
                         <h1 className="font-sub">2025</h1>
@@ -140,6 +142,30 @@ export function About() {
                         </span>
                         From strangers to legends. From street chess to facing
                         Vishy Anand and Gukesh.
+                    </div>
+
+                    <div className="md:absolute md:bottom-8 md:left-[130vw] flex items-center">
+                        <img
+                            src={img4}
+                            alt="about image 4"
+                            className="object-cover object-center max-w-62 h-auto"
+                        />
+                    </div>
+
+                    <div className="flex flex-col md:absolute md:bottom-2 md:left-[165vw] font-sub max-w-62 h-auto">
+                        <span className="font-body font-bold">
+                            04 / The Takeover
+                        </span>
+                        This is just the opening. More games. More places. More
+                        chaos.
+                    </div>
+
+                    <div className="md:absolute md:top-18 md:left-[155vw] flex items-center">
+                        <img
+                            src={img5}
+                            alt="about image 5"
+                            className="object-cover object-center max-w-62 h-auto"
+                        />
                     </div>
                 </div>
             </div>
