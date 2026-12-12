@@ -30,12 +30,15 @@ export function About() {
 
             const mm = gsap.matchMedia();
             mm.add("(min-width: 1280px)", () => {
+                gsap.set(".slide-left", { opacity: 1 });
+                gsap.set(".slide-left", { opacity: 1 });
+
                 const track = scrollSection.current;
                 const wrapper = scrollCont.current;
 
                 const distance = () => track.scrollWidth - wrapper.clientWidth;
 
-                gsap.to(track, {
+                const horizontalAni = gsap.to(track, {
                     x: () => -distance(),
                     ease: "none",
                     scrollTrigger: {
@@ -47,6 +50,34 @@ export function About() {
                         pinSpacing: true,
                         invalidateOnRefresh: true,
                     },
+                });
+
+                gsap.utils.toArray(".slide-left").forEach((el) => {
+                    gsap.from(el, {
+                        y: -30,
+                        opacity: 0,
+                        duration: 0.7,
+                        ease: "power3.inOut",
+                        scrollTrigger: {
+                            trigger: el,
+                            containerAnimation: horizontalAni,
+                            start: "top 90%",
+                        },
+                    });
+                });
+
+                gsap.utils.toArray(".slide-right").forEach((el) => {
+                    gsap.from(el, {
+                        y: 30,
+                        opacity: 0,
+                        duration: 0.7,
+                        ease: "power3.inOut",
+                        scrollTrigger: {
+                            trigger: el,
+                            containerAnimation: horizontalAni,
+                            start: "top 90%",
+                        },
+                    });
                 });
             });
 
