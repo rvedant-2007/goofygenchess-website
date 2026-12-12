@@ -29,7 +29,7 @@ export function About() {
             });
 
             const mm = gsap.matchMedia();
-            mm.add("(min-width: 768px)", () => {
+            mm.add("(min-width: 1280px)", () => {
                 const track = scrollSection.current;
                 const wrapper = scrollCont.current;
 
@@ -50,7 +50,7 @@ export function About() {
                 });
             });
 
-            mm.add("(max-width: 767px)", () => {
+            mm.add("(max-width: 1279px)", () => {
                 gsap.set(".slide-left", { opacity: 1 });
                 gsap.set(".slide-right", { opacity: 1 });
 
@@ -113,23 +113,23 @@ export function About() {
                 ref={scrollCont}
                 className="relative w-full overflow-hidden"
             >
-                <h1 className="font-body font-black text-3xl py-12 text-center">
+                <h1 className="font-body font-black text-3xl py-24 text-center">
                     THE GOOFYVERSE
                 </h1>
 
                 <div
                     id="scrollSection"
                     ref={scrollSection}
-                    className="flex flex-col md:flex-row gap-22 md:gap-0 items-center relative py-12 h-full md:h-[60vh] w-full md:w-[200vw] text-white text-xs md:text-md"
+                    className="flex flex-col xl:flex-row gap-24 items-center relative h-full xl:h-[60vh] w-full xl:w-max xl:px-[15vw] text-white text-md xl:text-lg"
                 >
-                    <div className="slide-left md:absolute md:top-1/2 md:-translate-y-1/2 md:left-[10vw] flex flex-col items-center text-center">
+                    <div className="slide-left xl:self-center flex flex-col items-center text-center max-w-62 shrink-0">
                         <h1 className="font-body">2025</h1>
                         <h1 className="font-sub">
                             IT STARTED WITH A CHESSBOARD.
                         </h1>
                     </div>
 
-                    <div className="slide-right md:absolute md:top-4 md:left-[15%] flex flex-col items-center text-center gap-2">
+                    <div className="slide-right xl:self-start flex flex-col items-center text-center gap-2 max-w-62 shrink-0">
                         <img
                             src={img1}
                             alt="about image 1"
@@ -137,7 +137,7 @@ export function About() {
                         />
                     </div>
 
-                    <div className="slide-left flex flex-col md:absolute md:top-28 md:left-[25%] font-sub">
+                    <div className="slide-left flex flex-col xl:self-center font-sub max-w-62 shrink-0">
                         <span className="font-body font-bold">
                             01 / The Opening
                         </span>
@@ -146,7 +146,7 @@ export function About() {
                         chessboard, a camera and an idea.
                     </div>
 
-                    <div className="slide-right md:absolute md:bottom-6 md:left-[33%] flex items-center">
+                    <div className="slide-right xl:self-end flex items-center max-w-62 shrink-0">
                         <img
                             src={img2}
                             alt="about image 2"
@@ -154,7 +154,7 @@ export function About() {
                         />
                     </div>
 
-                    <div className="slide-left flex flex-col md:absolute md:bottom-8 md:left-[48%] font-sub max-w-62 h-auto">
+                    <div className="slide-left flex flex-col xl:self-center font-sub max-w-62 shrink-0">
                         <span className="font-body font-bold">
                             02 / The Gambit
                         </span>
@@ -162,7 +162,7 @@ export function About() {
                         expected.
                     </div>
 
-                    <div className="slide-right md:absolute md:top-6 md:left-[45%] flex items-center">
+                    <div className="slide-right xl:self-start flex items-center max-w-62 shrink-0">
                         <img
                             src={img3}
                             alt="about image 3"
@@ -170,7 +170,7 @@ export function About() {
                         />
                     </div>
 
-                    <div className="slide-left flex flex-col md:absolute md:top-18 md:left-[58%] font-sub max-w-62 h-auto">
+                    <div className="slide-left flex flex-col xl:self-center font-sub max-w-62 shrink-0">
                         <span className="font-body font-bold">
                             03 / The Middlegame
                         </span>
@@ -178,7 +178,7 @@ export function About() {
                         Vishy Anand and Gukesh.
                     </div>
 
-                    <div className="slide-right md:absolute md:bottom-8 md:left-[65%] flex items-center">
+                    <div className="slide-right xl:self-end flex items-center max-w-62 shrink-0">
                         <img
                             src={img4}
                             alt="about image 4"
@@ -186,7 +186,7 @@ export function About() {
                         />
                     </div>
 
-                    <div className="slide-left flex flex-col md:absolute md:bottom-2 md:left-[83%] font-sub max-w-62 h-auto">
+                    <div className="slide-left flex flex-col xl:self-center font-sub max-w-62 shrink-0">
                         <span className="font-body font-bold">
                             04 / The Takeover
                         </span>
@@ -194,7 +194,7 @@ export function About() {
                         chaos.
                     </div>
 
-                    <div className="slide-right md:absolute md:top-18 md:left-[78%] flex items-center">
+                    <div className="slide-right xl:self-start flex items-center max-w-62 shrink-0">
                         <img
                             src={img5}
                             alt="about image 5"
