@@ -1,12 +1,15 @@
-@import url('https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Syne:wght@400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Syne:wght@400..800&display=swap');
 @import "tailwindcss";
 
 @theme {
-  --color-hero-bg: #111111;
-  --color-hero-bg-second: #FF4838;
-  --color-hero-font-secondary: #D5FF3F;
-  --font-hero: "Anton", sans-serif;
-  --font-body: "Syne", sans-serif;
-  --font-sub-sp: "Plus Jakarta Sans", sans-serif;
-  --font-sub: "IBM Plex Sans", sans-serif;
+    --color-hero-bg: #111111;
+    --color-hero-bg-second: #ff4838;
+    --color-hero-font: #d5ff3f;
+    --color-bg-third: #191414;
+
+    --font-hero: "Anton", sans-serif;
+    --font-body: "Syne", sans-serif;
+    --font-sub-sp: "Plus Jakarta Sans", sans-serif;
+    --font-sub: "IBM Plex Sans", sans-serif;
+    --font-italic-sub: "Newsreader", sans-serif;
 }
