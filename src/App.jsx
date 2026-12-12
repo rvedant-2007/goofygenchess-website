@@ -1,7 +1,7 @@
 import { Hero } from "./comps/Hero";
 import { About } from "./comps/About";
 import { Load } from "./comps/Load";
-import { Archive } from "./comps/Archive";
+import { Fame } from "./comps/Fame";
 
 import { useState } from "react";
 
@@ -13,7 +13,7 @@ function App() {
             {!load && <Load onComplete={() => setLoad(true)} />}
             <Hero />
             <About />
-            <Archive />
+            <Fame />
         </main>
     );
 }
