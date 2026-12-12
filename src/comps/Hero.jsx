@@ -57,24 +57,23 @@ export function Hero() {
                     t1.to(scroll1.current, {
                         clipPath: inset,
                         ease: "power1.out",
+                        duration: 1,
                     });
 
                     t1.from(
                         "#text1",
                         {
                             yPercent: -y,
-                            ease: "power3.out",
                         },
-                        "-=0.3",
+                        "-=0.75",
                     );
 
                     t1.from(
                         "#text2",
                         {
                             yPercent: y,
-                            ease: "power3.out",
                         },
-                        "-=0.6",
+                        "-=0.75",
                     );
 
                     t1.to(
@@ -122,7 +121,7 @@ export function Hero() {
             {/* LAYER-2 */}
 
             <div className="absolute inset-0 min-h-screen w-full flex items-center justify-center bg-hero-bg-second z-20">
-                <div className="font-hero text-hero-font-secondary text-5xl sm:text-9xl flex flex-col items-center justify-center relative h-full w-full">
+                <div className="font-hero text-hero-font text-5xl sm:text-9xl flex flex-col items-center justify-center relative h-full w-full">
                     <span id="text1" className="absolute top-[22%] sm:top-2">
                         SUTHERSHUN
                     </span>
