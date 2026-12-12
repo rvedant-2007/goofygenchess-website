@@ -129,7 +129,7 @@ export function About() {
                         </h1>
                     </div>
 
-                    <div className="slide-right md:absolute md:top-4 md:left-[30vw] flex flex-col items-center text-center gap-2">
+                    <div className="slide-right md:absolute md:top-4 md:left-[15%] flex flex-col items-center text-center gap-2">
                         <img
                             src={img1}
                             alt="about image 1"
@@ -137,7 +137,7 @@ export function About() {
                         />
                     </div>
 
-                    <div className="slide-left flex flex-col md:absolute md:top-28 md:left-[50vw] font-sub">
+                    <div className="slide-left flex flex-col md:absolute md:top-28 md:left-[25%] font-sub">
                         <span className="font-body font-bold">
                             01 / The Opening
                         </span>
@@ -146,7 +146,7 @@ export function About() {
                         chessboard, a camera and an idea.
                     </div>
 
-                    <div className="slide-right md:absolute md:bottom-6 md:left-[65vw] flex items-center">
+                    <div className="slide-right md:absolute md:bottom-6 md:left-[33%] flex items-center">
                         <img
                             src={img2}
                             alt="about image 2"
@@ -154,7 +154,7 @@ export function About() {
                         />
                     </div>
 
-                    <div className="slide-left flex flex-col md:absolute md:bottom-8 md:left-[95vw] font-sub max-w-62 h-auto">
+                    <div className="slide-left flex flex-col md:absolute md:bottom-8 md:left-[48%] font-sub max-w-62 h-auto">
                         <span className="font-body font-bold">
                             02 / The Gambit
                         </span>
@@ -162,7 +162,7 @@ export function About() {
                         expected.
                     </div>
 
-                    <div className="slide-right md:absolute md:top-6 md:left-[90vw] flex items-center">
+                    <div className="slide-right md:absolute md:top-6 md:left-[45%] flex items-center">
                         <img
                             src={img3}
                             alt="about image 3"
@@ -170,7 +170,7 @@ export function About() {
                         />
                     </div>
 
-                    <div className="slide-left flex flex-col md:absolute md:top-18 md:left-[115vw] font-sub max-w-62 h-auto">
+                    <div className="slide-left flex flex-col md:absolute md:top-18 md:left-[58%] font-sub max-w-62 h-auto">
                         <span className="font-body font-bold">
                             03 / The Middlegame
                         </span>
@@ -178,7 +178,7 @@ export function About() {
                         Vishy Anand and Gukesh.
                     </div>
 
-                    <div className="slide-right md:absolute md:bottom-8 md:left-[130vw] flex items-center">
+                    <div className="slide-right md:absolute md:bottom-8 md:left-[65%] flex items-center">
                         <img
                             src={img4}
                             alt="about image 4"
@@ -186,7 +186,7 @@ export function About() {
                         />
                     </div>
 
-                    <div className="slide-left flex flex-col md:absolute md:bottom-2 md:left-[165vw] font-sub max-w-62 h-auto">
+                    <div className="slide-left flex flex-col md:absolute md:bottom-2 md:left-[83%] font-sub max-w-62 h-auto">
                         <span className="font-body font-bold">
                             04 / The Takeover
                         </span>
@@ -194,7 +194,7 @@ export function About() {
                         chaos.
                     </div>
 
-                    <div className="slide-right md:absolute md:top-18 md:left-[155vw] flex items-center">
+                    <div className="slide-right md:absolute md:top-18 md:left-[78%] flex items-center">
                         <img
                             src={img5}
                             alt="about image 5"
