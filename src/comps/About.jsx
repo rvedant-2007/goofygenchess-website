@@ -113,14 +113,14 @@ export function About() {
                 ref={scrollCont}
                 className="relative w-full overflow-hidden"
             >
-                <h1 className="font-body font-black text-3xl py-24 text-center">
+                <h1 className="font-body font-black text-3xl py-18 text-center">
                     THE GOOFYVERSE
                 </h1>
 
                 <div
                     id="scrollSection"
                     ref={scrollSection}
-                    className="flex flex-col xl:flex-row gap-24 items-center relative h-full xl:h-[60vh] w-full xl:w-max xl:px-[15vw] text-white text-md xl:text-lg"
+                    className="flex flex-col xl:flex-row gap-24 items-center relative h-full xl:h-[60vh] w-full xl:w-max py-22 xl:py-0 xl:px-[15vw] text-white text-md xl:text-lg"
                 >
                     <div className="slide-left xl:self-center flex flex-col items-center text-center max-w-62 shrink-0">
                         <h1 className="font-body">2025</h1>
