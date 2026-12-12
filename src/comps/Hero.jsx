@@ -50,7 +50,7 @@ export function Hero() {
                     });
 
                     t1.to(heroCont.current, {
-                        yPercent: -0.5,
+                        yPercent: -0.3,
                         ease: "none",
                     });
 
