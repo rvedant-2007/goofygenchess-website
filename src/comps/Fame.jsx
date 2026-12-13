@@ -25,7 +25,7 @@ export function Fame() {
                     duration: 0.6,
                     scrollTrigger: {
                         trigger: el,
-                        start: "top 75%",
+                        start: "top 70%",
                     },
                 });
             });
