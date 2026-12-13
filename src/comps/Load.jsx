@@ -14,6 +14,9 @@ const CRITICAL_IMAGES = [
   "/img/about_04.png",
   "/img/about_05.png",
   "/img/bg.png",
+  "/img/archive_img.png",
+  "/img/fame01.png",
+  "/img/footer.png",
 ];
 
 export function Load({ onComplete }) {
