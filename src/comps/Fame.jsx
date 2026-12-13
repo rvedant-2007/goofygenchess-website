@@ -5,6 +5,7 @@ import { useRef } from "react";
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
 const img = "/img/archive_img.png";
+const img2 = "/img/fame01.png";
 
 export function Fame() {
     const curtain = useRef(null);
@@ -47,16 +48,6 @@ export function Fame() {
             invalidateOnRefresh: true,
             scrub: 0.8,
         });
-
-        gsap.from(".text-slide-up", {
-            y: 35,
-            opacity: 0,
-            duration: 0.6,
-            scrollTrigger: {
-                trigger: ".text-slide-up",
-                start: "top 50%",
-            },
-        });
     });
 
     return (
@@ -91,7 +82,7 @@ export function Fame() {
                 <div className="xl:absolute xl:right-12 xl:top-24 flex flex-col items-center gap-12 xl:gap-32">
                     <img
                         src={img}
-                        alt="Archive Goofy Image"
+                        alt="Fame Goofy Image 01"
                         className="max-w-[70vw] xl:max-w-[25vw] h-auto"
                     />
 
@@ -106,20 +97,25 @@ export function Fame() {
 
             <div
                 ref={curtain}
-                className="min-h-screen w-full bg-[#1F241D] text-white flex flex-col items-center gap-12 py-18 px-12 z-20"
+                className="h-full w-full bg-[#1F241D] text-white z-20"
             >
-                <h1 className="text-lg font-sub self-start">
-                    NOT JUST A GAME ANYMORE.
-                </h1>
-                <div className="flex flex-col items-center my-auto gap-2">
-                    <span className="text-slide-up font-hero tracking-wider font-bold text-[12rem] text-amber-500">
+                <div className="min-h-screen w-full flex flex-col xl:flex-row gap-28 xl:gap-4 items-center justify-center px-8">
+                    <h1 className="slide-up text-5xl xl:text-7xl font-body font-bold tracking-wider">
+                        NOT JUST A GAME ANYMORE.
+                    </h1>
+                    <div>
+                        <img src={img2} alt="Fame Goofy Image 01" className="max-w-[60vw] xl:max-w-[40vw]" />
+                    </div>
+                </div>
+
+                <div className="h-screen w-full flex flex-col items-center justify-center gap-2 px-8">
+                    <span className="slide-up font-hero tracking-wider font-bold text-[14rem] text-amber-500">
                         1M+
                     </span>
                     <span className="font-body tracking-widest">
                         YOUTUBE COMMUNITY
                     </span>
                 </div>
-                <h1 className="mt-auto font-sub">The Goofy Gang</h1>
             </div>
         </section>
     );
