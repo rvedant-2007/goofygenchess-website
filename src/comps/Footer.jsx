@@ -44,7 +44,7 @@ export function Footer() {
             ref={cont}
             className="h-screen w-full flex flex-col relative items-center bg-bg-third border-[12px] border-hero-bg-second overflow-hidden text-white"
         >
-            <h1 className="slide-up-text font-hero text-5xl xl:text-9xl tracking-widest z-10 mt-[35vh] xl:mt-28">
+            <h1 className="slide-up-text font-hero text-[2.6rem] xl:text-9xl tracking-widest z-10 mt-[35vh] xl:mt-28">
                 GOOFYGENCHESS
             </h1>
 
