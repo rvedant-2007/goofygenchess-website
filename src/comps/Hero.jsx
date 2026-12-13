@@ -106,8 +106,8 @@ export function Hero() {
                 className="absolute inset-0 min-h-screen w-full flex flex-col items-center justify-center z-30"
             >
                 <div ref={heroCont} className="absolute inset-0">
-                    <h1 className="absolute inset-x-0 top-50 mx-auto text-center font-hero text-white text-5xl md:text-9xl">
-                        GOOFY GEN CHESS
+                    <h1 className="absolute inset-x-0 top-50 mx-auto text-center font-hero text-white text-5xl md:text-9xl tracking-widest">
+                        GOOFYGENCHESS
                     </h1>
 
                     <img
