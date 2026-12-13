@@ -2,6 +2,7 @@ import { Hero } from "./comps/Hero";
 import { About } from "./comps/About";
 import { Load } from "./comps/Load";
 import { Fame } from "./comps/Fame";
+import { Footer } from "./comps/Footer";
 
 import { useState } from "react";
 
@@ -14,6 +15,7 @@ function App() {
             <Hero />
             <About />
             <Fame />
+            <Footer />
         </main>
     );
 }
