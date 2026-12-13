@@ -18,6 +18,7 @@ export function Fame() {
             gsap.from(el, {
                 y: 35,
                 opacity: 0,
+                delay: 0.1,
                 duration: 0.6,
                 scrollTrigger: {
                     trigger: el,
@@ -101,7 +102,8 @@ export function Fame() {
             >
                 <div className="min-h-screen w-full flex flex-col xl:flex-row gap-28 xl:gap-4 items-center justify-center px-8">
                     <h1 className="slide-up text-5xl xl:text-7xl font-body font-bold tracking-wider">
-                        NOT JUST A GAME ANYMORE.
+                        NOT JUST A 
+                        GAME ANYMORE.
                     </h1>
                     <div>
                         <img src={img2} alt="Fame Goofy Image 01" className="max-w-[60vw] xl:max-w-[40vw]" />
