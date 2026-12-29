@@ -56,23 +56,37 @@ export function Footer() {
                 />
             </div>
 
-            <div className="tracking-wide self-end mt-auto p-8 flex flex-col gap-4 text-center items-center z-30">
-                <h1 className="text-xl font-body font-light">FOLLOW ON</h1>
-                <div className="flex flex-col gap-2 font-hero tracking-wide">
+            <div className="w-full mt-auto p-6 sm:p-8 flex items-end justify-between gap-4 z-30">
+                <p className="font-body text-xs sm:text-sm text-white/80 tracking-wide">
+                    Blundered together by{" "}
                     <a
-                        className="text-base cursor-pointer hover:text-amber-400 transition-colors duration-300"
-                        href="https://www.youtube.com/@goofygen_chess"
-                        target="blank"
+                        href="https://vethanthavel.vercel.app"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-hero text-sm sm:text-base tracking-wider text-hero-font hover:text-amber-400 underline decoration-hero-font/50 underline-offset-4 transition-colors duration-300"
                     >
-                        YOUTUBE
+                        Ved
                     </a>
-                    <a
-                        className="text-base cursor-pointer hover:text-amber-400 transition-colors duration-300"
-                        href="https://www.instagram.com/goofygenchess?lqvp=ZDNlZDc0MzIxNw=="
-                        target="blank"
-                    >
-                        INSTAGRAM
-                    </a>
+                </p>
+
+                <div className="tracking-wide flex flex-col gap-4 text-center items-center">
+                    <h1 className="text-xl font-body font-light">FOLLOW ON</h1>
+                    <div className="flex flex-col gap-2 font-hero tracking-wide">
+                        <a
+                            className="text-base cursor-pointer hover:text-amber-400 transition-colors duration-300"
+                            href="https://www.youtube.com/@goofygen_chess"
+                            target="blank"
+                        >
+                            YOUTUBE
+                        </a>
+                        <a
+                            className="text-base cursor-pointer hover:text-amber-400 transition-colors duration-300"
+                            href="https://www.instagram.com/goofygenchess?lqvp=ZDNlZDc0MzIxNw=="
+                            target="blank"
+                        >
+                            INSTAGRAM
+                        </a>
+                    </div>
                 </div>
             </div>
         </section>
